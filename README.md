@@ -1,5 +1,7 @@
 # 선박통합관리시스템
 
+> **혼자 만든 개인 작업입니다. 실제 회사와 무관합니다.**
+
 > Ship Integrated Management System
 
 [![Demo](https://img.shields.io/badge/🚢_Live_Demo-배포화면_보기-0077b6?style=for-the-badge)](https://heralife.github.io/ship-management-system)
