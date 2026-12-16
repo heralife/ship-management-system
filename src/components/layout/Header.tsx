@@ -17,8 +17,8 @@ const Header: React.FC<HeaderProps> = ({ onMenuClick, collapsed, onToggleCollaps
   const currentLabel = ROUTE_LABELS[pathSegments[0]] || '대시보드';
 
   return (
-    <header className="sticky top-0 z-30 bg-navy-900/80 backdrop-blur-md border-b border-navy-700 px-6 py-4">
-      <div className="flex items-center justify-between">
+    <header className="sticky top-0 z-30 bg-navy-900/80 backdrop-blur-md border-b border-navy-700 px-6 h-[73px] shrink-0 flex items-center">
+      <div className="flex w-full items-center justify-between">
         <div className="flex items-center gap-4">
           {/* 모바일: 드로어 열기 */}
           <button onClick={onMenuClick} className="lg:hidden text-navy-300 hover:text-foreground">
