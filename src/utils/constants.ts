@@ -1,6 +1,7 @@
 export const ITEMS_PER_PAGE = 10;
 
 export const ROUTE_LABELS: Record<string, string> = {
+  'system-info': '시스템 정보',
   dashboard: '대시보드',
   ships: '선박관리',
   voyages: '운항관리',

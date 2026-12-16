@@ -12,7 +12,7 @@ interface KPICardProps {
 const KPICard: React.FC<KPICardProps> = ({ title, value, change, icon, iconBgColor = 'bg-maritime-blue/20' }) => {
   return (
     <div className="card">
-      <div className="flex items-center justify-between">
+      <div className="flex items-start justify-between">
         <div>
           <p className="text-navy-300 text-sm mb-1">{title}</p>
           <p className="text-2xl font-bold text-foreground">{value}</p>
