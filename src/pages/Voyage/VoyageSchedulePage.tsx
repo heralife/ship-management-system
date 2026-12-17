@@ -45,7 +45,7 @@ const VoyageSchedulePage: React.FC = () => {
         <div className="space-y-4">
           {monthVoyages.map(voyage => (
             <Link key={voyage.id} to={`/voyages/${voyage.id}`} className="card block hover:border-maritime-blue transition-colors">
-              <div className="flex items-center justify-between">
+              <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                 <div className="flex items-center gap-4">
                   <div className="bg-maritime-blue/20 p-3 rounded-lg">
                     <Ship className="text-maritime-blue" size={20} />
@@ -58,7 +58,7 @@ const VoyageSchedulePage: React.FC = () => {
                     <p className="text-sm text-navy-300">{voyage.shipName} | {voyage.cargoType}</p>
                   </div>
                 </div>
-                <div className="text-right">
+                <div className="sm:text-right">
                   <p className="text-sm text-foreground">{voyage.departurePort.name} → {voyage.arrivalPort.name}</p>
                   <p className="text-xs text-navy-400">{voyage.departureDate} ~ {voyage.estimatedArrival}</p>
                 </div>

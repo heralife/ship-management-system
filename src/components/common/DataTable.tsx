@@ -25,7 +25,7 @@ function DataTable<T extends { id?: string }>({ columns, data, onRowClick, empty
 
   return (
     <div className="overflow-x-auto rounded-xl border border-navy-700">
-      <table className="w-full">
+      <table className="w-full whitespace-nowrap">
         <thead>
           <tr className="table-header">
             {columns.map(col => (
